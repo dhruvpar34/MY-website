@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WanderWay | Find your next escape</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home"><span class="brand-mark">W</span> wander<span>way</span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation">☰</button>
+    <nav class="main-nav" id="main-nav">
+      <a href="#destinations">Destinations</a>
+      <a href="#packages">Packages</a>
+      <a href="#stays">Stays</a>
+      <a href="#flights">Flights</a>
+      <a href="#gallery">Gallery</a>
+    </nav>
+    <div class="header-actions">
+      <button class="text-button" id="login-open">Log in</button>
+      <button class="button button-dark button-small" id="register-open">Sign up</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">MAKE ROOM FOR SOMEWHERE NEW</p>
+        <h1>The world is wide.<br><em>Go find your place.</em></h1>
+        <p class="hero-copy">Thoughtful trips, beautiful stays and little moments that stay with you.</p>
+        <a class="button button-light" href="#destinations">Explore destinations <span>↗</span></a>
+      </div>
+      <div class="hero-note"><span class="note-dot"></span> Curated escapes, made simple</div>
+    </section>
+
+    <section class="search-wrap container" aria-label="Search travel">
+      <div class="search-heading">
+        <div><p class="eyebrow">START YOUR JOURNEY</p><h2>Where to next?</h2></div>
+        <span class="muted small">Your next story starts here.</span>
+      </div>
+      <form class="travel-search" id="travel-search">
+        <label><span>Destination</span><input id="search-destination" type="text" placeholder="Try Bali, Jaipur, Paris"></label>
+        <label><span>Travel type</span><select id="search-type"><option value="all">Any experience</option><option value="beach">Beach</option><option value="mountain">Mountain</option><option value="city">City</option><option value="culture">Culture</option></select></label>
+        <label><span>When</span><input type="date" id="search-date"></label>
+        <button class="button button-orange" type="submit">Search trips <span>⌕</span></button>
+      </form>
+    </section>
+
+    <section class="section container" id="destinations">
+      <div class="section-top">
+        <div><p class="eyebrow">A FEW PLACES TO FALL FOR</p><h2>Find your kind of <em>beautiful.</em></h2></div>
+        <a class="arrow-link" href="#packages">See all trips ↗</a>
+      </div>
+      <div class="filter-row" id="destination-filters">
+        <button class="filter active" data-filter="all">All places</button>
+        <button class="filter" data-filter="beach">Beach</button>
+        <button class="filter" data-filter="mountain">Mountain</button>
+        <button class="filter" data-filter="city">City</button>
+        <button class="filter" data-filter="culture">Culture</button>
+      </div>
+      <div class="destination-grid" id="destination-grid">
+        <article class="destination-card" data-type="beach" data-name="Bali Indonesia">
+          <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=900&q=85" alt="Bali tropical temple and greenery">
+          <div class="card-overlay"><span class="location-tag">INDONESIA</span><h3>Bali</h3><p>Island days & slow mornings</p><span class="card-price">From ₹24,999</span></div>
+        </article>
+        <article class="destination-card" data-type="mountain" data-name="Swiss Alps Switzerland">
+          <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=900&q=85" alt="Snowy mountain range">
+          <div class="card-overlay"><span class="location-tag">SWITZERLAND</span><h3>Swiss Alps</h3><p>Fresh air, high peaks</p><span class="card-price">From ₹69,999</span></div>
+        </article>
+        <article class="destination-card" data-type="city" data-name="Kyoto Japan">
+          <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=900&q=85" alt="Traditional Kyoto street">
+          <div class="card-overlay"><span class="location-tag">JAPAN</span><h3>Kyoto</h3><p>Old streets, new memories</p><span class="card-price">From ₹54,999</span></div>
+        </article>
+        <article class="destination-card" data-type="culture" data-name="Jaipur India">
+          <img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=900&q=85" alt="Hawa Mahal in Jaipur">
+          <div class="card-overlay"><span class="location-tag">INDIA</span><h3>Jaipur</h3><p>Colour, craft & heritage</p><span class="card-price">From ₹8,499</span></div>
+        </article>
+      </div>
+      <p class="empty-state" id="empty-destinations" hidden>No destinations match that search. Try another place or filter.</p>
+    </section>
+
+    <section class="story-band">
+      <div class="story-image"></div>
+      <div class="story-copy">
+        <p class="eyebrow light">TRAVEL A LITTLE DIFFERENTLY</p>
+        <h2>Less planning stress.<br><em>More living in the moment.</em></h2>
+        <p>We bring the details together so you can focus on the parts worth remembering — the food, the views, and the people you meet along the way.</p>
+        <a class="button button-light" href="#itinerary">Plan your trip ↗</a>
+      </div>
+    </section>
+
+    <section class="section container" id="packages">
+      <div class="section-top">
+        <div><p class="eyebrow">GOOD TRIPS, ALREADY THOUGHT THROUGH</p><h2>Packages worth <em>packing for.</em></h2></div>
+        <span class="muted small">Sample prices per person</span>
+      </div>
+      <div class="package-grid">
+        <article class="package-card">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85" alt="Mountain lake travel view">
+          <div class="package-body"><div class="package-meta"><span>5 days · 4 nights</span><span>★ 4.9</span></div><h3>Himalayan hideaway</h3><p>Quiet mountain stays, guided walks and evenings by the fire.</p><div class="package-bottom"><strong>₹18,500 <small>/ person</small></strong><button class="button button-outline package-book" data-package="Himalayan hideaway">View details</button></div></div>
+        </article>
+        <article class="package-card">
+          <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=900&q=85" alt="Maldives overwater villas">
+          <div class="package-body"><div class="package-meta"><span>4 days · 3 nights</span><span>★ 4.8</span></div><h3>Maldives blue escape</h3><p>Clear water, island dining and time to do absolutely nothing.</p><div class="package-bottom"><strong>₹42,000 <small>/ person</small></strong><button class="button button-outline package-book" data-package="Maldives blue escape">View details</button></div></div>
+        </article>
+        <article class="package-card">
+          <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=85" alt="Colourful Italian coastal village">
+          <div class="package-body"><div class="package-meta"><span>7 days · 6 nights</span><span>★ 4.9</span></div><h3>Italian coast & cafés</h3><p>Seaside towns, local flavours and unhurried afternoons.</p><div class="package-bottom"><strong>₹76,000 <small>/ person</small></strong><button class="button button-outline package-book" data-package="Italian coast & cafés">View details</button></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="booking-section" id="stays">
+      <div class="container booking-layout">
+        <div class="booking-intro"><p class="eyebrow light">A GOOD NIGHT'S REST</p><h2>Stay somewhere<br><em>that feels right.</em></h2><p>Find a cosy base for your next adventure. Search our sample stays by destination and dates.</p></div>
+        <form class="booking-card" id="hotel-form">
+          <h3>Find a stay</h3>
+          <label>Destination<input required placeholder="City or destination" id="hotel-city"></label>
+          <div class="form-two"><label>Check in<input type="date" required id="hotel-checkin"></label><label>Check out<input type="date" required id="hotel-checkout"></label></div>
+          <label>Guests<select id="hotel-guests"><option>1 guest</option><option selected>2 guests</option><option>3 guests</option><option>4 guests</option></select></label>
+          <button class="button button-orange full" type="submit">Search stays</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section container" id="flights">
+      <div class="section-top">
+        <div><p class="eyebrow">GETTING THERE IS PART OF IT</p><h2>Find a flight, <em>then take off.</em></h2></div>
+      </div>
+      <form class="flight-form" id="flight-form">
+        <label>From<input required placeholder="Delhi (DEL)" id="flight-from"></label>
+        <button class="swap-button" type="button" id="swap-flight" aria-label="Swap cities">⇄</button>
+        <label>To<input required placeholder="Mumbai (BOM)" id="flight-to"></label>
+        <label>Departure<input required type="date" id="flight-date"></label>
+        <label>Travellers<select id="flight-travellers"><option>1 adult</option><option selected>2 adults</option><option>3 adults</option><option>4 adults</option></select></label>
+        <button class="button button-dark" type="submit">Search flights</button>
+      </form>
+      <p class="small muted">Flight search is a frontend demo. No airline inventory or ticket purchase is connected.</p>
+    </section>
+
+    <section class="itinerary-section" id="itinerary">
+      <div class="container itinerary-layout">
+        <div><p class="eyebrow">MAKE THE DAYS YOURS</p><h2>A little plan.<br><em>A lot of possibility.</em></h2><p class="muted">Build a simple day-by-day outline for your next trip.</p></div>
+        <form class="itinerary-card" id="itinerary-form">
+          <label>Trip destination<input required id="itinerary-place" placeholder="e.g. Jaipur"></label>
+          <label>What would you like to do?<input required id="itinerary-activity" placeholder="e.g. Visit the old city"></label>
+          <label>Day<select id="itinerary-day"><option>Day 1</option><option>Day 2</option><option>Day 3</option><option>Day 4</option><option>Day 5</option></select></label>
+          <button class="button button-dark full" type="submit">Add to itinerary +</button>
+          <div class="itinerary-list" id="itinerary-list"><p class="muted small">Your planned activities will appear here.</p></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section container" id="gallery">
+      <div class="section-top"><div><p class="eyebrow">POSTCARDS FROM EVERYWHERE</p><h2>The world, in <em>little frames.</em></h2></div><span class="muted small">A few views to get you dreaming</span></div>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=85" alt="Ocean waves and beach">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=85" alt="Mountain lake">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=85" alt="City skyline at night">
+        <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=85" alt="Snowy mountain peaks">
+        <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=900&q=85" alt="Coastal village">
+      </div>
+    </section>
+
+    <section class="review-section">
+      <div class="container">
+        <div class="section-top"><div><p class="eyebrow">KIND WORDS FROM THE ROAD</p><h2>Stories travelers <em>brought home.</em></h2></div></div>
+        <div class="review-grid">
+          <article class="review-card"><div class="stars">★★★★★</div><p>“Everything felt easy, from choosing the stay to figuring out what to do each day. We came home with a camera full of memories.”</p><div class="review-person"><span class="avatar">AS</span><div><strong>Ananya S.</strong><small>Jaipur trip · October 2026</small></div></div></article>
+          <article class="review-card"><div class="stars">★★★★★</div><p>“The itinerary gave us a lovely starting point without making the holiday feel scheduled. Exactly the balance we wanted.”</p><div class="review-person"><span class="avatar">RK</span><div><strong>Rohan K.</strong><small>Bali trip · September 2026</small></div></div></article>
+          <article class="review-card"><div class="stars">★★★★☆</div><p>“A thoughtful way to compare ideas for our family break. The destination notes helped us narrow things down.”</p><div class="review-person"><span class="avatar">MP</span><div><strong>Meera P.</strong><small>Himachal trip · August 2026</small></div></div></article>
+        </div>
+        <form class="review-form" id="review-form">
+          <h3>Share your travel note</h3>
+          <div class="form-two"><label>Your name<input required id="review-name" placeholder="Your name"></label><label>Rating<select id="review-rating"><option value="5">★★★★★ - Loved it</option><option value="4">★★★★☆ - Great</option><option value="3">★★★☆☆ - Good</option><option value="2">★★☆☆☆ - Okay</option><option value="1">★☆☆☆☆ - Needs work</option></select></label></div>
+          <label>Your review<textarea required id="review-text" rows="3" placeholder="Tell us about your experience..."></textarea></label>
+          <button class="button button-dark" type="submit">Submit review</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-layout">
+        <div><p class="eyebrow light">WE'RE HERE TO HELP</p><h2>Have a trip<br><em>in mind?</em></h2><p>Tell us what you're dreaming about. We'll help you take the first step.</p><p class="contact-detail">hello@wanderway.example<br>Mon–Sat · 9:00 AM – 6:00 PM</p></div>
+        <form class="contact-form" id="contact-form">
+          <label>Your name<input required placeholder="Full name"></label>
+          <label>Email address<input required type="email" placeholder="you@example.com"></label>
+          <label>What can we help with?<select><option>Plan a trip</option><option>Package enquiry</option><option>Hotel or flight question</option><option>Something else</option></select></label>
+          <label>Your message<textarea required rows="4" placeholder="A few details about your plans..."></textarea></label>
+          <button class="button button-orange full" type="submit">Send message ↗</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="admin-section container" id="admin">
+      <div class="admin-heading"><div><p class="eyebrow">DEMO MANAGEMENT AREA</p><h2>Admin <em>overview.</em></h2><p class="muted small">For demonstration only. This is not a secure administrator login.</p></div><button class="button button-outline" id="admin-toggle">Open admin panel</button></div>
+      <div class="admin-panel" id="admin-panel" hidden>
+        <div class="admin-stats"><div><span>Registered demo users</span><strong id="user-count">0</strong></div><div><span>Demo enquiries</span><strong id="booking-count">0</strong></div><div><span>Submitted reviews</span><strong id="review-count">0</strong></div></div>
+        <div class="admin-columns"><div><h3>Recent enquiries</h3><ul id="admin-bookings"><li class="muted">No enquiries yet.</li></ul></div><div><h3>Recent reviews</h3><ul id="admin-reviews"><li class="muted">No reviews yet.</li></ul></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-main"><a class="brand brand-footer" href="#home"><span class="brand-mark">W</span> wander<span>way</span></a><p>Go a little further. Come back with a story.</p><div><a href="#destinations">Destinations</a><a href="#contact">Contact</a><a href="#admin">Admin</a></div></div>
+    <div class="container footer-bottom"><span>© 2026 WanderWay Travel. Demo project.</span><span>Made for curious travellers.</span></div>
+  </footer>
+
+  <div class="modal" id="auth-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="true"></div>
+    <div class="modal-box">
+      <button class="modal-close" id="modal-close" aria-label="Close">×</button>
+      <p class="eyebrow">WELCOME TO WANDERWAY</p><h2 id="auth-title">Create your account</h2>
+      <form id="auth-form">
+        <label id="name-field">Full name<input id="auth-name" placeholder="Your name"></label>
+        <label>Email address<input type="email" id="auth-email" required placeholder="you@example.com"></label>
+        <label>Password<input type="password" id="auth-password" required minlength="4" placeholder="At least 4 characters"></label>
+        <button class="button button-dark full" id="auth-submit" type="submit">Create account</button>
+      </form>
+      <p class="auth-switch" id="auth-switch">Already registered? <button id="switch-auth">Log in</button></p>
+      <p class="tiny muted">Demo only: account details are stored in this browser, not on a secure server.</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
