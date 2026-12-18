@@ -1,0 +1,605 @@
+/* Basic Settings */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+
+
+/* Navigation Bar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+    background-color: white;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #333;
+}
+
+.logo span {
+    background-color: #ffdf00;
+    color: #5e20a4;
+    padding: 7px 12px;
+    border-radius: 5px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #6b21a8;
+}
+
+.post-btn {
+    background-color: #6b21a8;
+    color: white;
+    padding: 12px 18px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+.profile-area {
+    position: relative;
+}
+
+.profile-btn {
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.profile-btn img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-menu {
+    display: none;
+    position: absolute;
+    top: 50px;
+    right: 0;
+    width: 230px;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 2px 12px #ccc;
+    border-radius: 10px;
+    z-index: 100;
+}
+
+.profile-menu h3 {
+    margin-bottom: 8px;
+}
+
+.profile-menu p {
+    color: gray;
+    font-size: 13px;
+    word-break: break-word;
+}
+
+.profile-menu hr {
+    margin: 15px 0;
+}
+
+#logout-btn {
+    width: 100%;
+    padding: 10px;
+    background: #e64b5d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* Hero Section */
+
+.hero {
+    height: 430px;
+    background-image: linear-gradient(rgba(30, 10, 50, 0.55),
+            rgba(30, 10, 50, 0.55)), url("images/banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content {
+    width: 80%;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+
+/* Search Box */
+
+.search-box {
+    background-color: white;
+    max-width: 750px;
+    margin: auto;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.search-tabs {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 15px;
+}
+
+.search-tabs a {
+    text-decoration: none;
+    color: #333;
+    padding: 8px;
+}
+
+.search-tabs a:first-child {
+    color: #6b21a8;
+    border-bottom: 3px solid #6b21a8;
+}
+
+.search-area {
+    display: flex;
+    gap: 10px;
+}
+
+.search-area input {
+    flex: 1;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+}
+
+.search-area button {
+    background-color: #6b21a8;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* Popular Cities */
+
+.cities {
+    padding: 60px 7%;
+    text-align: center;
+}
+
+.cities h2,
+.properties h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.cities>p,
+.properties>p {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.city-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.city-card {
+    width: 30%;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px #ddd;
+    padding-bottom: 15px;
+}
+
+.city-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.city-card h3 {
+    margin-top: 15px;
+}
+
+.city-card p {
+    color: #777;
+    margin-top: 5px;
+}
+
+
+/* Property Section */
+
+.properties {
+    padding: 50px 7%;
+    background-color: #f8f6fa;
+    text-align: center;
+}
+
+.property-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.property-card {
+    width: 31%;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 2px 10px #ddd;
+}
+
+.property-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.property-info {
+    padding: 18px;
+}
+
+.property-type {
+    background-color: #f0e5ff;
+    color: #6b21a8;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.property-info h3 {
+    margin: 15px 0 8px;
+}
+
+.property-info p {
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.property-details {
+    display: flex;
+    gap: 20px;
+    color: #777;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.property-info button {
+    width: 100%;
+    padding: 12px;
+    background-color: #6b21a8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* Banner */
+
+.banner {
+    margin: 50px 7%;
+    padding: 50px 20px;
+    background-color: #eee4f8;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.banner h2 {
+    margin-bottom: 12px;
+}
+
+.banner p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.banner button {
+    background-color: #6b21a8;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #241432;
+    color: white;
+    padding: 45px 7% 15px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.footer-container h3 {
+    margin-bottom: 15px;
+}
+
+.footer-container p {
+    margin-bottom: 10px;
+    color: #ddd;
+}
+
+.footer-container a {
+    display: block;
+    color: #ddd;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #55445f;
+    padding-top: 20px;
+    margin-top: 30px;
+    color: #ddd;
+}
+
+
+/* Buy Section */
+
+.buy-section {
+    padding: 50px 7%;
+    background-color: #f8f6fa;
+}
+
+.buy-section h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.buy-section>p {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+
+/* Property Container */
+
+.buy-container,
+.rent-container,
+.commercial-container {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+
+/* Property Card */
+
+.buy-card,
+.rent-card,
+.commercial-card {
+    width: 31%;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px #ddd;
+}
+
+.buy-card img,
+.rent-card img,
+.commercial-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+/* Property Information */
+
+.buy-info,
+.rent-info,
+.commercial-info {
+    padding: 18px;
+}
+
+.buy-info h3,
+.rent-info h3,
+.commercial-info h3 {
+    margin-bottom: 10px;
+}
+
+.buy-info p,
+.rent-info p,
+.commercial-info p {
+    color: #777;
+    margin-bottom: 12px;
+}
+
+.rent-section {
+    padding: 50px 7%;
+    background-color: #ffffff;
+}
+
+.rent-section h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.rent-section>p {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.commercial-section {
+    padding: 50px 7%;
+    background-color: #f8f6fa;
+}
+
+.commercial-section h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.commercial-section>p {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.hide {
+    display: none;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        height: 450px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .hero-content {
+        width: 90%;
+    }
+
+    .search-area {
+        flex-direction: column;
+    }
+
+    .city-container,
+    .property-container,
+    .buy-container,
+    .rent-container,
+    .commercial-container {
+        flex-direction: column;
+    }
+
+    .city-card,
+    .property-card,
+    .buy-card,
+    .rent-card,
+    .commercial-card {
+        width: 100%;
+    }
+
+    .footer-container {
+        flex-direction: column;
+    }
+
+}
+
+.view-details-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    background-color: #6b21a8;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.view-details-btn:hover {
+    background-color: #4c147e;
+}
+
+
+#fav-property {
+    text-decoration: underline;
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+
+#profile-id {
+    text-decoration: underline;
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.fav-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 14px;
+    margin-left: 0px;
+    background-color: #ffffff;
+    color: #6b21a8;
+    border: 1.5px solid #6b21a8;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.fav-btn {
+    margin-top: 10px;
+    width: 100%;
+    padding: 9px 12px;
+    border: 1.5px solid #61209d;
+    border-radius: 5px;
+    background-color: #612fa7;
+    color: #efe5e5;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}

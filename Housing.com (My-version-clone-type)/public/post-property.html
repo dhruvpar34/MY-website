@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Property | Housing</title>
+    <link rel="stylesheet" href="post-property.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h2><a href="index.html" style="color:inherit;text-decoration:none;">Housing<span>.com</span></a></h2>
+
+        <div class="nav-links">
+            <a href="index.html#hero">Home</a>
+            <a href="index.html#buy">Buy</a>
+            <a href="index.html#rent">Rent</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <a href="login.html" class="login-btn" id="login-nav-link">Login</a>
+    </nav>
+
+    <!-- Main Section -->
+    <main class="main-container">
+
+        <div class="page-heading">
+            <h1>Post Your Property</h1>
+            <p>Reach thousands of people looking for their dream home.</p>
+        </div>
+
+        <form class="property-form" id="property-form">
+
+            <!-- Category -->
+            <section class="form-section">
+                <h2>1. Property Category</h2>
+                <p>Select what you want to post.</p>
+
+                <div class="category-options">
+                    <label>
+                        <input type="radio" name="category"
+                        value="Buy" required>
+                        <span>Sell Property</span>
+                    </label>
+
+                    <label>
+                        <input type="radio" name="category"
+                        value="Rent">
+                        <span>Rent Property</span>
+                    </label>
+
+                    <label>
+                        <input type="radio" name="category"
+                        value="Commercial">
+                        <span>Commercial Property</span>
+                    </label>
+                </div>
+            </section>
+
+            <!-- Property Details -->
+            <section class="form-section">
+                <h2>2. Property Details</h2>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>Property Title</label>
+                        <input type="text" name="title"
+                        placeholder="e.g. 3 BHK Luxury Apartment" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Property Type</label>
+                        <select name="type" required>
+                            <option value="">Select Property Type</option>
+                            <option>Apartment</option>
+                            <option>Independent House</option>
+                            <option>Villa</option>
+                            <option>Plot / Land</option>
+                            <option>Office Space</option>
+                            <option>Shop</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Bedrooms</label>
+                        <select name="bedrooms">
+                            <option value="">Select Bedrooms</option>
+                            <option>1 BHK</option>
+                            <option>2 BHK</option>
+                            <option>3 BHK</option>
+                            <option>4 BHK</option>
+                            <option>5+ BHK</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Bathrooms</label>
+                        <select name="bathrooms">
+                            <option value="">Select Bathrooms</option>
+                            <option>1</option>
+                            <option>2</option>
+                            <option>3</option>
+                            <option>4+</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Property Area (sq.ft.)</label>
+                        <input type="number" name="area"
+                        placeholder="e.g. 1200" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Property Price (₹)</label>
+                        <input type="number" name="price"
+                        placeholder="Enter price" required>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Location -->
+            <section class="form-section">
+                <h2>3. Property Location</h2>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>City</label>
+                        <input type="text" name="city"
+                        placeholder="Enter city" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Locality / Area</label>
+                        <input type="text" name="location"
+                        placeholder="e.g. Greater Noida" required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label>Full Address</label>
+                        <textarea name="address"
+                        placeholder="Enter complete property address"
+                        required></textarea>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Images -->
+            <section class="form-section">
+                <h2>4. Property Images</h2>
+                <p>Upload images of your property.</p>
+
+                <label class="upload-box">
+                    <input type="file" name="images"
+                    accept="image/*">
+                    <span class="upload-icon">+</span>
+                    <strong>Click to upload images</strong>
+                    <small>Upload property photos from your device</small>
+                </label>
+            </section>
+
+            <!-- Description -->
+            <section class="form-section">
+                <h2>5. Property Description</h2>
+
+                <div class="form-group">
+                    <label>Describe Your Property</label>
+                    <textarea name="description"
+                    placeholder="Tell buyers about your property, facilities, nearby locations..."
+                    required></textarea>
+                </div>
+            </section>
+
+            <!-- Contact -->
+            <section class="form-section">
+                <h2>6. Contact Details</h2>
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>Your Name</label>
+                        <input type="text" name="owner"
+                        placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Mobile Number</label>
+                        <input type="tel" name="phone"
+                        placeholder="10 digit mobile number"
+                        pattern="[0-9]{10}" required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label>Email Address</label>
+                        <input type="email" name="email"
+                        placeholder="Enter email address" required>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Submit -->
+            <div class="submit-section">
+                <p>Check your property details before submitting.</p>
+                <button type="submit">Post Your Property</button>
+                <p id="post-message" style="margin-top:15px;font-weight:bold;"></p>
+            </div>
+
+        </form>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Housing Clone. All Rights Reserved.</p>
+    </footer>
+
+    <script src="auth.js"></script>
+    <script src="post-property.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile | Housing Clone</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html"><span>H</span> HOUSING</a>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#buy">Buy</a></li>
+                <li><a href="index.html#rent">Rent</a></li>
+                <li><a href="index.html#commercial">Commercial</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <a href="post-property.html" class="post-btn">Post Property</a>
+                <button type="button" class="logout-btn" id="logout-btn">Logout</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="profile-container">
+        <!-- Shown if not logged in -->
+        <section class="guest-notice hidden" id="guest-notice">
+            <h2>You are not logged in</h2>
+            <p>Please log in as a Visitor or Dealer to view your profile and dashboard.</p>
+            <a href="login.html" class="primary-btn">Go to Login</a>
+        </section>
+
+        <!-- Shown when logged in -->
+        <section class="profile-layout hidden" id="profile-content">
+            <!-- Profile Card -->
+            <aside class="profile-card">
+                <div class="avatar" id="user-avatar">U</div>
+                <h2 id="user-name">User Name</h2>
+                <span class="role-badge" id="user-role">Visitor</span>
+
+                <div class="info-list">
+                    <p><strong>Email:</strong> <span id="user-email">-</span></p>
+                    <p><strong>Mobile:</strong> <span id="user-phone">-</span></p>
+                    <p><strong>Age:</strong> <span id="user-age">-</span></p>
+                    <p><strong>Gender:</strong> <span id="user-gender">-</span></p>
+                </div>
+
+                <div class="card-actions">
+                    <a href="index.html" class="secondary-btn">Browse Properties</a>
+                </div>
+            </aside>
+
+            <!-- Right Panel: Visitor View vs Dealer Dashboard -->
+            <div class="main-panel">
+                <!-- Visitor Basic Profile Panel -->
+                <div class="panel-box hidden" id="visitor-panel">
+                    <h3>Visitor Profile</h3>
+                    <p class="panel-subtitle">
+                        Your basic account overview and saved favourite properties.
+                    </p>
+
+                    <div class="stats-row">
+                        <div class="stat-box">
+                            <h4 id="visitor-fav-count">0</h4>
+                            <p>Favourite Properties</p>
+                        </div>
+                        <div class="stat-box">
+                            <h4>Visitor</h4>
+                            <p>Account Mode</p>
+                        </div>
+                    </div>
+
+                    <h4 class="section-title">Saved Favourites</h4>
+                    <div id="visitor-favourites-list" class="items-grid"></div>
+                </div>
+
+                <!-- Dealer Dashboard Panel -->
+                <div class="panel-box hidden" id="dealer-panel">
+                    <div class="dashboard-header">
+                        <div>
+                            <h3>Dealer Property Dashboard</h3>
+                            <p class="panel-subtitle">
+                                Manage and track the properties you have posted on the website.
+                            </p>
+                        </div>
+                        <a href="post-property.html" class="primary-btn">+ Post New Property</a>
+                    </div>
+
+                    <div class="stats-row">
+                        <div class="stat-box">
+                            <h4 id="dealer-total-count">0</h4>
+                            <p>Posted Properties</p>
+                        </div>
+                        <div class="stat-box">
+                            <h4 id="dealer-buy-count">0</h4>
+                            <p>For Sale (Buy)</p>
+                        </div>
+                        <div class="stat-box">
+                            <h4 id="dealer-rent-count">0</h4>
+                            <p>For Rent / Commercial</p>
+                        </div>
+                    </div>
+
+                    <p id="dashboard-status" class="status-note"></p>
+                    <div id="dealer-properties-list" class="items-grid"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="auth.js"></script>
+    <script src="profile.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,282 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f3f8;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-container {
+    width: 900px;
+    min-height: 570px;
+    background: white;
+    display: flex;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Left Section */
+
+.left-section {
+    width: 42%;
+    background: #5e2585;
+    color: white;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.left-section h2 {
+    font-size: 25px;
+}
+
+.left-section h2 span {
+    color: #ffcf4a;
+}
+
+.left-content h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.left-content p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #e8dcef;
+}
+
+.bottom-text {
+    font-size: 12px;
+    color: #e8dcef;
+}
+
+/* Right Section */
+
+.right-section {
+    width: 58%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 35px;
+}
+
+.form-box {
+    width: 100%;
+    max-width: 350px;
+}
+
+.form-box h2 {
+    font-size: 27px;
+    color: #29202f;
+    margin-bottom: 8px;
+}
+
+.form-box>p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+form label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 15px 0 8px;
+}
+
+form input:not([type="checkbox"]),
+form select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+    font-size: 13px;
+    background: white;
+}
+
+form input:focus,
+form select:focus {
+    border-color: #71369a;
+}
+
+.form-row {
+    display: flex;
+    gap: 12px;
+}
+
+.form-col {
+    flex: 1;
+}
+
+/* Password */
+
+.password-box {
+    position: relative;
+}
+
+.password-box span {
+    position: absolute;
+    right: 12px;
+    top: 13px;
+    font-size: 12px;
+    color: #71369a;
+    cursor: pointer;
+}
+
+/* Options */
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px 0;
+    font-size: 12px;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.form-options a,
+.switch-text a,
+.terms a {
+    color: #71369a;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Buttons */
+
+form button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 6px;
+    background: #71369a;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+form button:hover {
+    background: #542276;
+}
+
+.switch-text {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+    color: #666;
+}
+
+.switch-text a {
+    font-weight: bold;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+    color: #999;
+    font-size: 12px;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #ddd;
+}
+
+.google-btn {
+    width: 100%;
+    padding: 12px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.google-btn:hover {
+    background: #f8f5fa;
+}
+
+.terms {
+    text-align: center;
+    font-size: 11px;
+    line-height: 1.7;
+    color: #999;
+    margin-top: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
+#message {
+    font-size: 13px;
+    text-align: center;
+    margin-top: 12px;
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .login-container {
+        width: 100%;
+        min-height: auto;
+        flex-direction: column;
+    }
+
+    .left-section {
+        width: 100%;
+        padding: 25px;
+        min-height: 190px;
+    }
+
+    .left-content h1 {
+        font-size: 28px;
+        margin-top: 25px;
+    }
+
+    .left-content p {
+        font-size: 12px;
+    }
+
+    .bottom-text {
+        display: none;
+    }
+
+    .right-section {
+        width: 100%;
+        padding: 30px 22px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+}

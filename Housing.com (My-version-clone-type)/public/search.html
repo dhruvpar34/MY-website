@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Search Properties | Housing</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="search.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <span>H</span> HOUSING
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#buy">Buy</a></li>
+                <li><a href="index.html#rent">Rent</a></li>
+                <li><a href="index.html#commercial">Commercial</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-btn">
+                <a href="post-property.html" class="post-btn">Post Property</a>
+                <a href="login.html" class="post-btn" id="login-nav-link">Log-in</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- Search Header -->
+    <section class="search-header">
+
+        <h1>Find Your Perfect Property</h1>
+
+        <p>Explore properties across your favourite locations.</p>
+
+        <form class="result-search" id="result-search">
+
+            <input
+                type="text"
+                id="location-input"
+                name="location"
+                placeholder="Search city, locality or property"
+            >
+
+            <button type="submit">Search</button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Search Results -->
+    <section class="search-results">
+
+        <div class="result-heading">
+
+            <div>
+                <h2>Search Results</h2>
+                <p id="result-count">Finding properties...</p>
+            </div>
+
+        </div>
+
+
+        <!-- Property Cards will appear here -->
+        <div class="result-container" id="result-container">
+
+        </div>
+
+
+        <!-- No Results -->
+        <div class="no-results" id="no-results">
+
+            <h2>No Properties Found!</h2>
+
+            <p>Try searching another city or locality.</p>
+
+            <a href="index.html#hero">Back to Home</a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="footer-container">
+
+            <div>
+                <h2>HOUSING</h2>
+                <p>Find your dream home with us.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="index.html#buy">Buy Property</a>
+                <a href="index.html#rent">Rent Property</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <p>Email: info@housing.com</p>
+                <p>Phone: +91 9876543210</p>
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            © 2026 Housing Clone. Made for learning.
+        </p>
+
+    </footer>
+
+
+    <script src="auth.js"></script>
+    <script src="search.js"></script>
+
+</body>
+</html>

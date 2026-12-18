@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Property Details | Housing</title>
+    <link rel="stylesheet" href="property-detail.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <div class="logo">
+                <span>H</span> HOUSING
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#buy">Buy</a></li>
+                <li><a href="index.html#rent">Rent</a></li>
+                <li><a href="index.html#commercial">Commercial</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-btn">
+                <a href="post-property.html" class="post-btn">Post Property</a>
+                <a href="login.html" class="post-btn" id="login-nav-link">Log-in</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="property-page">
+
+        <!-- Property Image -->
+        <div class="property-image">
+            <img id="property-image" src="images/house1.jpg" alt="Property" onerror="this.src='images/house1.jpg'">
+        </div>
+
+        <!-- Property Information -->
+        <section class="property-info">
+
+            <div class="top-info">
+                <div>
+                    <p class="category" id="property-category">For Sale</p>
+                    <h1 id="property-title">2 BHK Apartment</h1>
+                    <p class="location" id="property-location">
+                        Noida, Sector 62
+                    </p>
+                </div>
+
+                <h2 class="price" id="property-price">₹65 Lakh</h2>
+            </div>
+
+            <hr>
+
+            <h2>Property Overview</h2>
+
+            <div class="overview">
+                <div>
+                    <h3 id="property-bhk">2 BHK</h3>
+                    <p>Bedrooms</p>
+                </div>
+
+                <div>
+                    <h3 id="property-bathroom">2</h3>
+                    <p>Bathrooms</p>
+                </div>
+
+                <div>
+                    <h3 id="property-area">1200 Sq.ft</h3>
+                    <p>Area</p>
+                </div>
+
+                <div>
+                    <h3 id="property-status">Ready to Move</h3>
+                    <p>Status</p>
+                </div>
+            </div>
+
+            <hr>
+
+            <h2>About This Property</h2>
+
+            <p class="description" id="property-description">
+                A beautiful apartment with modern interiors,
+                spacious rooms and excellent connectivity.
+            </p>
+
+            <hr>
+
+            <h2>Property Details</h2>
+
+            <div class="details">
+                <p><b>Property Type:</b> <span id="property-type">Apartment</span></p>
+                <p><b>Furnishing:</b> <span id="property-furnishing">Semi-Furnished</span></p>
+                <p><b>Floor:</b> <span id="property-floor">5th Floor</span></p>
+                <p><b>Facing:</b> <span id="property-facing">East</span></p>
+                <p><b>Parking:</b> <span id="property-parking">Available</span></p>
+            </div>
+
+            <hr>
+
+            <!-- Owner Details -->
+            <h2>Owner Details</h2>
+
+            <div class="owner">
+                <div>
+                    <h3 id="owner-name">Property Owner</h3>
+                    <p>Property Owner</p>
+                </div>
+            </div>
+
+            <!-- Contact Button -->
+            <div class="contact-section">
+                <h2>Interested in this Property?</h2>
+                <p>Contact the owner to get more information.</p>
+
+                <a id="contact-button" href="contact.html">
+                    Contact Us
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="auth.js"></script>
+    <script src="property-detail.js"></script>
+
+</body>
+</html>
